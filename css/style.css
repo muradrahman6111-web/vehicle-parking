@@ -35,3 +35,12 @@ footer { background: #111827; color: white; text-align: center; padding: 16px; }
 .form-box label { display: block; margin: 12px 0 4px; }
 .form-box .btn { width: 100%; margin-top: 20px; }
 .form-box p { text-align: center; margin-top: 16px; }
+.slots { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(80px, 1fr)); margin-top: 8px; }
+.slots input { position: absolute; opacity: 0; width: 1px; min-height: 1px; }
+.slots span {
+    display: block; text-align: center; padding: 16px 4px; cursor: pointer;
+    border: 2px solid #16a34a; border-radius: 8px; background: #dcfce7;
+}
+.slots input:checked + span { background: #2563eb; border-color: #2563eb; color: white; }
+.slots input:focus-visible + span { outline: 3px solid #f59e0b; }
+.slots input:disabled + span { background: #fee2e2; border-color: #dc2626; cursor: not-allowed; }

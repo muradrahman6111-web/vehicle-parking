@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Book Slot - Vehicle Parking</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+    <nav class="container">
+        <strong>Vehicle Parking</strong>
+        <div class="links">
+            <a href="index.html">Home</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+            <a href="booking.html">Book Slot</a>
+        </div>
+    </nav>
+</header>
+
+<main class="container">
+    <form class="card form-box">
+        <h2>Book Parking Slot</h2>
+        <label for="vehicle">Vehicle Number</label>
+        <input type="text" id="vehicle" placeholder="Dhaka Metro-GA 12-3456" required>
+        <label for="type">Vehicle Type</label>
+        <select id="type">
+            <option>Car</option>
+            <option>Bike</option>
+            <option>Microbus</option>
+        </select>
+        <label for="date">Date</label>
+        <input type="date" id="date" required>
+        <label for="time">Time</label>
+        <input type="time" id="time" required>
+        <label>Select Slot (green = free, red = booked)</label>
+        <div class="slots">
+            <label><input type="radio" name="slot" required><span>A1</span></label>
+            <label><input type="radio" name="slot"><span>A2</span></label>
+            <label><input type="radio" name="slot" disabled><span>A3</span></label>
+            <label><input type="radio" name="slot"><span>A4</span></label>
+            <label><input type="radio" name="slot" disabled><span>B1</span></label>
+            <label><input type="radio" name="slot"><span>B2</span></label>
+            <label><input type="radio" name="slot"><span>B3</span></label>
+            <label><input type="radio" name="slot"><span>B4</span></label>
+        </div>
+        <button class="btn" type="submit">Confirm Booking</button>
+    </form>
+</main>
+
+<footer>© 2026 Vehicle Parking Management System</footer>
+</body>
+</html>

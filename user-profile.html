@@ -1,0 +1,290 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile | ParkEase</title>
+
+    <link rel="stylesheet" href="css/profile-style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="profile-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="brand">
+            <i class="fa-solid fa-square-parking"></i>
+            <span>ParkEase</span>
+        </div>
+
+        <p class="menu-title">MENU</p>
+
+        <nav class="sidebar-menu">
+            <a href="index.html">
+                <i class="fa-solid fa-house"></i> Dashboard
+            </a>
+
+            <a href="booking.html">
+                <i class="fa-solid fa-car"></i> Book Parking
+            </a>
+
+            <a href="#" class="active">
+                <i class="fa-solid fa-user"></i> My Profile
+            </a>
+
+            <a href="#">
+                <i class="fa-solid fa-clock-rotate-left"></i> Parking History
+            </a>
+
+            <a href="#">
+                <i class="fa-solid fa-wallet"></i> Payment History
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="login.html">
+                <i class="fa-solid fa-right-from-bracket"></i> Logout
+            </a>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <p class="welcome-text">Welcome back,</p>
+                <h2>My Profile</h2>
+            </div>
+
+            <div class="topbar-user">
+                <i class="fa-solid fa-bell notification"></i>
+
+                <div class="mini-avatar">S</div>
+
+                <div>
+                    <strong>Shawrin</strong>
+                    <small>User Account</small>
+                </div>
+            </div>
+        </header>
+
+        <!-- Profile Banner -->
+        <section class="profile-banner">
+            <div class="banner-content">
+                <div class="profile-avatar">S</div>
+
+                <div class="profile-heading">
+                    <h1>Umme Shawrin Siddika</h1>
+                    <p><i class="fa-solid fa-envelope"></i>
+                        shawrin@example.com
+                    </p>
+                    <span class="user-badge">
+                        <i class="fa-solid fa-circle-check"></i>
+                        Verified User
+                    </span>
+                </div>
+            </div>
+
+            <button class="edit-btn" onclick="editProfile()">
+                <i class="fa-solid fa-pen"></i> Edit Profile
+            </button>
+        </section>
+
+        <!-- Statistics -->
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <div class="stat-icon purple">
+                    <i class="fa-solid fa-car"></i>
+                </div>
+                <div>
+                    <p>Total Bookings</p>
+                    <h2>24</h2>
+                    <small>All time bookings</small>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon green">
+                    <i class="fa-solid fa-square-parking"></i>
+                </div>
+                <div>
+                    <p>Active Booking</p>
+                    <h2>01</h2>
+                    <small>Currently reserved</small>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon orange">
+                    <i class="fa-solid fa-wallet"></i>
+                </div>
+                <div>
+                    <p>Total Spent</p>
+                    <h2>৳ 2,450</h2>
+                    <small>Parking expenses</small>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Profile Details -->
+        <section class="content-grid">
+
+            <div class="panel">
+                <div class="panel-header">
+                    <h3><i class="fa-solid fa-user"></i> Personal Information</h3>
+                </div>
+
+                <div class="info-grid">
+                    <div class="info-item">
+                        <label>Full Name</label>
+                        <p>Umme Shawrin Siddika</p>
+                    </div>
+
+                    <div class="info-item">
+                        <label>Email Address</label>
+                        <p>shawrin@example.com</p>
+                    </div>
+
+                    <div class="info-item">
+                        <label>Phone Number</label>
+                        <p>+880 1XXXXXXXXX</p>
+                    </div>
+
+                    <div class="info-item">
+                        <label>Account Type</label>
+                        <p>Regular User</p>
+                    </div>
+
+                    <div class="info-item">
+                        <label>Member Since</label>
+                        <p>December 2026</p>
+                    </div>
+
+                    <div class="info-item">
+                        <label>Location</label>
+                        <p>Dhaka, Bangladesh</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vehicle Information -->
+            <div class="panel">
+                <div class="panel-header">
+                    <h3><i class="fa-solid fa-car-side"></i> My Vehicle</h3>
+                    <button class="small-btn" onclick="addVehicle()">
+                        + Add Vehicle
+                    </button>
+                </div>
+
+                <div class="vehicle-card">
+                    <div class="vehicle-icon">
+                        <i class="fa-solid fa-car-side"></i>
+                    </div>
+
+                    <div class="vehicle-info">
+                        <h4>Toyota Corolla</h4>
+                        <p>Private Car</p>
+                        <span class="vehicle-number">DHAKA METRO-GA-1234</span>
+                    </div>
+
+                    <i class="fa-solid fa-ellipsis-vertical vehicle-menu"></i>
+                </div>
+
+                <div class="vehicle-card">
+                    <div class="vehicle-icon bike">
+                        <i class="fa-solid fa-motorcycle"></i>
+                    </div>
+
+                    <div class="vehicle-info">
+                        <h4>Honda Bike</h4>
+                        <p>Motorcycle</p>
+                        <span class="vehicle-number">DHAKA METRO-LA-5678</span>
+                    </div>
+
+                    <i class="fa-solid fa-ellipsis-vertical vehicle-menu"></i>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Recent Booking -->
+        <section class="panel recent-booking">
+
+            <div class="panel-header">
+                <h3><i class="fa-solid fa-clock"></i> Recent Booking</h3>
+                <a href="#" class="view-all">View All</a>
+            </div>
+
+            <div class="booking-table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Booking ID</th>
+                            <th>Parking Location</th>
+                            <th>Date</th>
+                            <th>Slot</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>#PK-1024</td>
+                            <td>Uttara Parking Center</td>
+                            <td>29 Dec 2026</td>
+                            <td>A-12</td>
+                            <td>৳ 150</td>
+                            <td><span class="status active-status">Active</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>#PK-1023</td>
+                            <td>Airport Parking Zone</td>
+                            <td>25 Dec 2026</td>
+                            <td>B-08</td>
+                            <td>৳ 200</td>
+                            <td><span class="status completed">Completed</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>#PK-1022</td>
+                            <td>Mirpur Parking Center</td>
+                            <td>20 Dec 2026</td>
+                            <td>C-05</td>
+                            <td>৳ 100</td>
+                            <td><span class="status completed">Completed</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+        <footer class="footer">
+            © 2026 ParkEase. All rights reserved.
+        </footer>
+
+    </main>
+
+</div>
+
+<script>
+    function editProfile() {
+        alert("Edit Profile feature will be connected soon!");
+    }
+
+    function addVehicle() {
+        alert("Add Vehicle feature will be connected soon!");
+    }
+</script>
+
+</body>
+</html>

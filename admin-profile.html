@@ -1,0 +1,309 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Profile</title>
+
+    <link rel="stylesheet" href="css/admin-profile.css">
+</head>
+<body>
+
+<div class="layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <span class="logo-icon">P</span>
+            <span>ParkEase</span>
+        </div>
+
+        <p class="menu-title">MAIN MENU</p>
+
+        <nav>
+            <a href="#" class="nav-link">▦ Dashboard</a>
+            <a href="#" class="nav-link">🅿 Parking Slots</a>
+            <a href="#" class="nav-link">▤ Bookings</a>
+            <a href="#" class="nav-link">♙ Users</a>
+            <a href="#" class="nav-link active">⚙ Admin Profile</a>
+        </nav>
+
+        <div class="logout">
+            <a href="#" class="nav-link">↪ Logout</a>
+        </div>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Header -->
+        <header class="header">
+
+            <div>
+                <p class="subtitle">ADMIN PANEL</p>
+                <h1>Admin Profile</h1>
+            </div>
+
+            <div class="admin-info">
+                <div class="small-avatar">A</div>
+
+                <div>
+                    <h4>Admin User</h4>
+                    <p>Administrator</p>
+                </div>
+            </div>
+
+        </header>
+
+        <!-- Welcome Section -->
+        <section class="welcome-card">
+
+            <div>
+                <span class="status">
+                    ● ACTIVE ACCOUNT
+                </span>
+
+                <h2>Welcome back, Admin!</h2>
+
+                <p>
+                    Manage your account details and keep your
+                    profile information up to date.
+                </p>
+            </div>
+
+            <div class="welcome-icon">⚙</div>
+
+        </section>
+
+        <!-- Content -->
+        <section class="content-grid">
+
+            <!-- Profile Card -->
+            <div class="card profile-card">
+
+                <div class="card-header">
+
+                    <div>
+                        <h2>Profile Overview</h2>
+                        <p>Your personal account information</p>
+                    </div>
+
+                    <button class="edit-btn" onclick="toggleEdit()">
+                        ✎ Edit Profile
+                    </button>
+
+                </div>
+
+                <!-- Profile Image -->
+                <div class="profile-intro">
+
+                    <div class="avatar">A</div>
+
+                    <div>
+                        <h3 id="displayName">Admin User</h3>
+                        <p>System Administrator</p>
+                        <span class="role">ADMIN</span>
+                    </div>
+
+                </div>
+
+                <!-- Profile Details -->
+                <div class="details-grid">
+
+                    <div class="detail">
+                        <span class="detail-icon">♙</span>
+                        <div>
+                            <label>Full Name</label>
+                            <strong id="nameInfo">Admin User</strong>
+                        </div>
+                    </div>
+
+                    <div class="detail">
+                        <span class="detail-icon">✉</span>
+                        <div>
+                            <label>Email Address</label>
+                            <strong id="emailInfo">admin@example.com</strong>
+                        </div>
+                    </div>
+
+                    <div class="detail">
+                        <span class="detail-icon">☎</span>
+                        <div>
+                            <label>Phone Number</label>
+                            <strong id="phoneInfo">+880 1XXXXXXXXX</strong>
+                        </div>
+                    </div>
+
+                    <div class="detail">
+                        <span class="detail-icon">▣</span>
+                        <div>
+                            <label>Role</label>
+                            <strong>Administrator</strong>
+                        </div>
+                    </div>
+
+                    <div class="detail">
+                        <span class="detail-icon">⌖</span>
+                        <div>
+                            <label>Location</label>
+                            <strong>Dhaka, Bangladesh</strong>
+                        </div>
+                    </div>
+
+                    <div class="detail">
+                        <span class="detail-icon">◷</span>
+                        <div>
+                            <label>Member Since</label>
+                            <strong>January 2026</strong>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Edit Profile Form -->
+                <form id="editForm" hidden>
+
+                    <h3>Edit Profile</h3>
+
+                    <label>
+                        Full Name
+                        <input type="text" id="nameInput"
+                               value="Admin User" required>
+                    </label>
+
+                    <label>
+                        Email Address
+                        <input type="email" id="emailInput"
+                               value="admin@example.com" required>
+                    </label>
+
+                    <label>
+                        Phone Number
+                        <input type="tel" id="phoneInput"
+                               value="+880 1XXXXXXXXX">
+                    </label>
+
+                    <div class="form-buttons">
+
+                        <button type="button"
+                                class="cancel-btn"
+                                onclick="toggleEdit()">
+                            Cancel
+                        </button>
+
+                        <button type="submit" class="save-btn">
+                            Save Changes
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+            <!-- Right Side -->
+            <div class="right-column">
+
+                <!-- Security Card -->
+                <div class="card security-card">
+
+                    <div class="card-header">
+                        <div>
+                            <h2>Account Security</h2>
+                            <p>Keep your account protected</p>
+                        </div>
+
+                        <span class="security-icon">✓</span>
+                    </div>
+
+                    <div class="password-info">
+
+                        <div>
+                            <h4>Password</h4>
+                            <p>Last updated: Not available</p>
+                        </div>
+
+                        <span class="protected">Protected</span>
+
+                    </div>
+
+                    <button class="password-btn"
+                            onclick="alert('Connect Change Password page')">
+                        Change Password →
+                    </button>
+
+                </div>
+
+                <!-- Status Card -->
+                <div class="card status-card">
+
+                    <h2>Account Status</h2>
+
+                    <h4 class="active-status">
+                        ● Account Active
+                    </h4>
+
+                    <p>
+                        Your administrator account is active
+                        and has access to the management panel.
+                    </p>
+
+                    <div class="access-info">
+                        <span>Access Level</span>
+                        <strong>Full Admin Access</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer>
+            © 2026 ParkEase Vehicle Parking Management System
+        </footer>
+
+    </main>
+
+</div>
+
+<script>
+
+    const form = document.getElementById("editForm");
+
+    function toggleEdit() {
+        form.hidden = !form.hidden;
+    }
+
+    form.addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+        const name = document.getElementById("nameInput").value;
+        const email = document.getElementById("emailInput").value;
+        const phone = document.getElementById("phoneInput").value;
+
+        document.getElementById("displayName").textContent = name;
+        document.getElementById("nameInfo").textContent = name;
+        document.getElementById("emailInfo").textContent = email;
+        document.getElementById("phoneInfo").textContent = phone;
+
+        document.querySelector(".avatar").textContent =
+            name.charAt(0).toUpperCase();
+
+        document.querySelector(".small-avatar").textContent =
+            name.charAt(0).toUpperCase();
+
+        form.hidden = true;
+
+        alert("Profile updated successfully!");
+
+    });
+
+</script>
+
+</body>
+</html>

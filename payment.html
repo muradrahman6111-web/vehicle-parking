@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment | ParkEase</title>
+
+    <link rel="stylesheet" href="css/payment-style.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="payment-container">
+
+    <div class="payment-header">
+        <a href="booking.html" class="back-btn">
+            <i class="fas fa-arrow-left"></i>
+        </a>
+        <h2>Complete Payment</h2>
+        <p>Secure your parking spot</p>
+    </div>
+
+    <div class="payment-content">
+
+        <div class="booking-summary">
+            <h3><i class="fas fa-car"></i> Booking Summary</h3>
+
+            <div class="summary-item">
+                <span>Parking Location</span>
+                <strong>ParkEase Parking Zone</strong>
+            </div>
+
+            <div class="summary-item">
+                <span>Vehicle</span>
+                <strong>Toyota Corolla</strong>
+            </div>
+
+            <div class="summary-item">
+                <span>Parking Duration</span>
+                <strong>2 Hours</strong>
+            </div>
+
+            <div class="summary-item">
+                <span>Parking Fee</span>
+                <strong>৳100</strong>
+            </div>
+
+            <div class="summary-item">
+                <span>Service Charge</span>
+                <strong>৳10</strong>
+            </div>
+
+            <div class="total-price">
+                <span>Total Amount</span>
+                <strong>৳110</strong>
+            </div>
+        </div>
+
+        <div class="payment-method">
+            <h3>Select Payment Method</h3>
+
+            <label class="payment-option">
+                <input type="radio" name="payment" value="bKash" checked>
+                <span><i class="fas fa-mobile-alt"></i> bKash</span>
+            </label>
+
+            <label class="payment-option">
+                <input type="radio" name="payment" value="Nagad">
+                <span><i class="fas fa-wallet"></i> Nagad</span>
+            </label>
+
+            <label class="payment-option">
+                <input type="radio" name="payment" value="Card">
+                <span><i class="fas fa-credit-card"></i> Debit / Credit Card</span>
+            </label>
+
+            <label class="payment-option">
+                <input type="radio" name="payment" value="Cash">
+                <span><i class="fas fa-money-bill-wave"></i> Cash</span>
+            </label>
+
+            <button class="pay-btn" onclick="makePayment()">
+                Pay ৳110 <i class="fas fa-lock"></i>
+            </button>
+
+            <p class="secure-text">
+                <i class="fas fa-shield-alt"></i>
+                Demo payment interface
+            </p>
+        </div>
+
+    </div>
+</div>
+
+<script>
+function makePayment() {
+    const selectedPayment = document.querySelector(
+        'input[name="payment"]:checked'
+    ).value;
+
+    alert(
+        "Demo Payment Successful!\n" +
+        "Payment Method: " + selectedPayment +
+        "\nAmount: ৳110"
+    );
+
+    window.location.href = "user-profile.html";
+}
+</script>
+
+</body>
+</html>

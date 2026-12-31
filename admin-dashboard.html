@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="css/dashboard-style.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+        <aside class="sidebar">
+            <h2>ParkEase</h2>
+
+            <nav>
+                <a href="admin-dashboard.html" class="active">Dashboard</a>
+                <a href="#">Users</a>
+                <a href="#">Parking Slots</a>
+                <a href="#">Bookings</a>
+                <a href="admin-profile.html">Profile</a>
+                <a href="#">Logout</a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+                <h1>Admin Dashboard</h1>
+                <div class="admin-info">
+                    <span>Welcome, Admin</span>
+                </div>
+            </header>
+
+            <section class="stats">
+
+                <div class="stat-card">
+                    <h3>Total Users</h3>
+                    <p>120</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Total Vehicles</h3>
+                    <p>85</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Total Parking Slots</h3>
+                    <p>50</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Available Slots</h3>
+                    <p>20</p>
+                </div>
+
+            </section>
+
+            <section class="booking-section">
+                <h2>Recent Bookings</h2>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Booking ID</th>
+                            <th>User Name</th>
+                            <th>Vehicle</th>
+                            <th>Parking Slot</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>#BK101</td>
+                            <td>Rahim</td>
+                            <td>Car</td>
+                            <td>A-01</td>
+                            <td class="active-status">Active</td>
+                        </tr>
+
+                        <tr>
+                            <td>#BK102</td>
+                            <td>Karim</td>
+                            <td>Bike</td>
+                            <td>B-05</td>
+                            <td class="pending-status">Pending</td>
+                        </tr>
+
+                        <tr>
+                            <td>#BK103</td>
+                            <td>Sumaiya</td>
+                            <td>Car</td>
+                            <td>A-03</td>
+                            <td class="active-status">Active</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
